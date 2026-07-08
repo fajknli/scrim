@@ -1,0 +1,16 @@
+[package]
+name = "scrim"
+version = "0.1.0"
+edition = "2021"
+description = "Wayland full-screen color overlay with file interface."
+license = "MIT"
+repository = "https://github.com/fajknli/scrim"
+readme = "README.md"
+keywords = ["wayland", "overlay", "layer-shell", "dimming", "scrim"]
+categories = ["command-line-utilities", "gui"]
+
+[dependencies]
+smithay-client-toolkit = { version = "0.19", default-features = false }
+wayland-client = "0.31"
+inotify = "0.11"
+ctrlc = "3"
